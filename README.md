@@ -481,7 +481,7 @@ Installation
 pip3 install "sglang[srt]>=0.4.1.post6" --find-links https://flashinfer.ai/whl/cu124/torch2.4/flashinfer/
 ```
 
-For offline engine api usage, please refer to [Offline Engine API](https://docs.sglang.ai/backend/offline_engine_api.html)
+For offline engine api usage, please refer to Offline Engine API
 
 #### Ollama inference
 
